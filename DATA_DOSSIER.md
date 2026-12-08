@@ -92,6 +92,10 @@ China (2019 base year) cases sit in clean years. Japan (2010-11) does not, see b
   Its 2011 monthly file is also 4-digit. So the Japan case is at 4 digits.
 - The UAE's monthly file for Jan-Jun 2010 is incomplete: about $1.3-2.0bn a month, against about
   $12-15bn a month in 2011. We do not use those six months.
+- **October 2017 is broken in the UAE's monthly file.** It shows $43.7bn of imports, about twice a
+  normal month ($20-25bn), and Iran's figure doubles too. The 2017 months add up to $295.5bn
+  against the UAE's annual $257.7bn. The 2018 months add up to $244.6bn (annual $244.7bn) and the
+  2019 months to $288.4bn (annual $288.4bn), so only 2017 is off. We leave October 2017 out.
 - The UAE reports in the HS version of the year: HS2007 for 2010-11, HS2012 in Jan 2017, HS2017
   from Feb 2017. Our 6-digit codes for Iran exist in both HS2012 and HS2017.
 
@@ -120,7 +124,7 @@ sanctions and food was not.
 
 | Case | Before | Shock | After | Why |
 | --- | --- | --- | --- | --- |
-| Iran | Jan 2017-Apr 2018 (16 months) | May-Oct 2018 left out (wind-down) | Nov 2018-Dec 2019 (14 months) | Whole UAE monthly window, clean years |
+| Iran | Jan 2017-Apr 2018, without Oct 2017 (15 months) | May-Oct 2018 left out (wind-down) | Nov 2018-Dec 2019 (14 months) | Whole UAE monthly window, clean years |
 | Japan | Jan-Feb 2011 (March is mixed) | Apr-Jun 2011 | Jul-Sep 2011 | UAE monthly file stops in Sep 2011 |
 | China | 2019 monthly, and Dec 2019, Jan, Mar, Apr 2020 as nearby months | Feb 2020 | Mar-Apr 2020 | Before the rest of the world locked down |
 
@@ -161,17 +165,17 @@ steel bars, 2015-17).
 ### Iran 2018 (UAE's own monthly records, all suppliers)
 File: `data/cases/iran2018_pre_post_summary.csv` (monthly averages, before vs after).
 
-- **Semi-finished steel (720711 and 720719 together):** Iran fell from $49.3m a month to $2.9m.
-  Other suppliers rose from $9.4m to $35.1m. So 55% of the lost value was replaced (59% of the
-  lost tonnes). The biggest gainers in 720711: Ukraine (+$7.4m a month, already a supplier),
-  Bahrain (+$5.3m, below the 1% world-export floor for 720711), Russia (+$3.1m, new),
-  Kazakhstan (+$1.4m, new).
-- **All five metal products:** Iran lost $54.4m a month, others gained $30.6m, 56% replaced.
-- **Zinc:** Iran went to zero, 29% of the value replaced. **Liquorice extract:** 9%.
-- **Food (vegetables, pistachios, watermelons):** Iran did not lose. $6.7m a month before,
+- **Semi-finished steel (720711 and 720719 together):** Iran fell from $45.2m a month to $2.9m.
+  Other suppliers rose from $6.4m to $35.1m. So 68% of the lost value was replaced (72% of the
+  lost tonnes). The biggest gainers in 720711: Ukraine (already a supplier), Bahrain (below the
+  1% world-export floor for 720711), Russia and Kazakhstan (both new to the UAE).
+- **All five metal products:** Iran lost $49.2m a month, others gained $34.2m, 70% replaced.
+- **Zinc:** Iran went to zero, 32% of the value replaced. **Liquorice extract:** 12%.
+- **Food (vegetables, pistachios, watermelons):** Iran did not lose. $5.8m a month before,
   $6.2m after. So there was nothing to replace.
-- **Timing:** Iran's sales of the 10 products were $45-170m a month until Oct 2018, $7m in
-  Dec 2018, and $4-22m a month in 2019.
+- **Timing:** Iran's sales of the 10 products stayed high until Oct 2018, fell to $7m in
+  Dec 2018, and ran at $4-22m a month in 2019.
+- These averages leave out October 2017 (see section 4). With it, the steel figure was 55%.
 
 So within one shock, products named in the sanctions collapsed and others did not. That is a
 natural comparison inside the Iran case.
@@ -219,11 +223,11 @@ should say whose customs reported it.
 
 1. **Japan at 4 digits only.** If we want 6 digits (small cars, specific trucks), we need Japan's
    own export records for 2010-12 (available monthly). Then we mix sides, and we must say so.
-2. **Not pulled yet (the free API quota ran out, then the computer running the browser went
-   offline):** China's exports to the UAE after April 2020, the UAE's annual 2019 and 2020
-   records for the China products (who replaced China), and the candidate pools for Japan and
-   China. `python scripts/pull_comtrade_cases.py china` and `... japan` pull all of it. The free
-   API allows a limited number of calls per hour, so the script waits when the quota runs out.
+2. **The full pull, all goods.** `scripts/pull_comtrade_all_goods.py` (double-click
+   `run_comtrade_pull.bat` on Windows) pulls everything the hit supplier sold to the UAE, the UAE's
+   totals for every product and by partner, and China's own monthly records, with no products
+   picked in advance. It checks every block against Comtrade's own total (`pull_log.csv`). The
+   10-product files in `data/cases/` were a first look. Redo the selection on the full data.
 3. **Who replaced China.** The UAE has no monthly records for 2020. Options: its annual 2019 vs
    2020 records (all suppliers, but 2020 is a COVID year everywhere), or other suppliers' monthly
    export records (but Vietnam, a likely phone replacer, needs checking).
@@ -242,7 +246,9 @@ should say whose customs reported it.
 | `data/cases/iran2018_candidates.txt` | Candidate substitutes per Iran product |
 | `data/cases/japan2011_uae_monthly_2011.csv` | Japan case: UAE monthly imports by main supplier, Jan-Sep 2011 |
 | `data/cases/china2020_china_reported_exports_to_uae_monthly.csv` | China case: China's monthly exports to the UAE, Jan 2019-Apr 2020 |
-| `scripts/pull_comtrade_cases.py` | Re-pulls all of the above from the Comtrade API (no key needed) |
+| `data/cases/china2020_uae_annual_summary.csv` | China case: the UAE's own annual records 2019-21, China's share and top gainers |
+| `scripts/pull_comtrade_cases.py` | Re-pulls the 10-product case files from the Comtrade API (no key needed) |
+| `scripts/pull_comtrade_all_goods.py`, `run_comtrade_pull.bat` | Pulls all goods for the three cases, with completeness checks |
 
 ## Sources
 - UN Comtrade API and data-availability endpoint: https://comtradeapi.un.org
