@@ -206,7 +206,7 @@ File: `data/cases/china2020_china_reported_exports_to_uae_monthly.csv`.
 | Iran had 71% of semi-finished steel (7207), then 11% | BACI, 4 digits | 86% of 720711 in 2017, and $0 by Q1 2019 | Same story, sharper at 6 digits |
 | Iran's exports to the UAE: $3.79bn (2017), $5.80bn (2018), $1.97bn (2019) | BACI | $1.85bn, $5.04bn, $1.24bn | BACI is higher because it also uses Iran's own export reports. Example: BACI shows $394m of cyclic hydrocarbons (2902) from Iran, which the UAE's records do not show at all |
 | Japan had 38% of cars in 2010 | BACI | 46% | The UAE figure is likely too high (29% unspecified in 2010) |
-| Japan's car shipments fell 74% in Apr-May 2011 | Japan's monthly export records | About 46% lower (Apr-Jun vs Jan-Feb) in the UAE's records | Different side and different baseline. Use one and say which |
+| Japan's car shipments fell 74% in Apr-May 2011 | Japan's monthly export records | About 47% lower (Apr-Jun vs Jan-Feb) in the UAE's records | Different side and different baseline. Use one and say which |
 | China Feb 2020 was a third of nearby months | China's export records | 0.33 | Confirmed |
 | "Gap" in 2013-16 only | Our audit | Also 2009-11 and 2021-23 | Corrected above |
 
@@ -227,7 +227,7 @@ should say whose customs reported it.
 3. **Who replaced China.** The UAE has no monthly records for 2020. Options: its annual 2019 vs
    2020 records (all suppliers, but 2020 is a COVID year everywhere), or other suppliers' monthly
    export records (but Vietnam, a likely phone replacer, needs checking).
-4. **Bahrain in Iran's steel.** Bahrain gained $5.3m a month but is not a big world exporter.
+4. **Bahrain in Iran's steel.** Bahrain gained $5.3m a month but is below the 1% world-export floor.
    Could be real (Bahrain has steel plants) or rerouting. Worth a look.
 5. **Value vs tonnes.** Both are in the files. Show both, as in the pig iron example.
 
