@@ -1,0 +1,15 @@
+Candidate substitutes for Iran's 10 products (rule: at least 1% of world exports on average in 2015-2017,
+exported in at least 2 of those 3 years; Iran and the UAE excluded). Source: UN Comtrade annual, reporter exports to World.
+"existing" = also sold at least USD 100k of the product to the UAE in 2017 (UAE's own monthly records); "new" = did not.
+S19 = "Other Asia, nes" in Comtrade (Taiwan).
+
+720711: existing=OMN TUR UKR | new=BRA BLR CAN FRA DEU JPN KAZ POL PRT RUS IND ESP
+790112: existing=JPN KOR NLD IND | new=BEL BRA BGR CAN FIN DEU MEX NAM NOR PER POL BFA
+780110: existing=KAZ MEX IND GBR | new=AUS BEL BGR CAN CHN FRA DEU ITA KOR MYS POL RUS SWE
+070999: existing=CHN FRA DEU ITA KEN NLD PAK IND ESP THA USA | new=BEL ISR MEX MAR
+130212: existing=CHN | new=AZE FRA DEU ISR JPN NLD TJK USA
+080251: existing=DEU TUR USA | new=GRC HKG NLD
+720837: existing=DEU JPN RUS SAU IND UKR | new=BEL BRA CAN FRA ITA KOR MEX S19 NLD POL ROU SRB SVK SWE TUR EGY GBR USA
+080711: existing=BRA MYS MAR ESP EGY | new=MMR CHN CRI GRC GTM HUN ITA MEX NLD VNM USA
+720719: existing=OMN IND | new=BHR HRV CZE FRA ITA JPN S19 POL ROU RUS SVK ZAF GBR
+252010: existing=OMN SAU | new=CAN CHN CYP FRA DEU LAO MEX NLD PAK ESP THA USA

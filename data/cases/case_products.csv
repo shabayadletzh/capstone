@@ -1,0 +1,31 @@
+case,code,level,description,supplier_musd_preyear,uae_total_musd_preyear,supplier_share_pct,pre_year,source
+iran2018,720711,HS6,"Semi-finished steel, <0.25% carbon, rectangular",416.0,485.0,85.8,2017,UAE-reported annual imports (Comtrade)
+iran2018,790112,HS6,"Zinc, unwrought, not alloyed",63.0,72.3,87.1,2017,UAE-reported annual imports (Comtrade)
+iran2018,780110,HS6,"Lead, unwrought, refined",39.2,58.9,66.6,2017,UAE-reported annual imports (Comtrade)
+iran2018,070999,HS6,"Vegetables n.e.c., fresh or chilled",35.1,109.2,32.1,2017,UAE-reported annual imports (Comtrade)
+iran2018,130212,HS6,"Liquorice extract",29.7,38.1,77.9,2017,UAE-reported annual imports (Comtrade)
+iran2018,080251,HS6,"Pistachios, in shell",26.4,43.0,61.4,2017,UAE-reported annual imports (Comtrade)
+iran2018,720837,HS6,"Hot-rolled steel coils, 4.75-10mm",24.9,78.3,31.8,2017,UAE-reported annual imports (Comtrade)
+iran2018,080711,HS6,"Watermelons, fresh",20.7,40.8,50.8,2017,UAE-reported annual imports (Comtrade)
+iran2018,720719,HS6,"Semi-finished steel, <0.25% carbon, other",20.4,51.8,39.4,2017,UAE-reported annual imports (Comtrade)
+iran2018,252010,HS6,"Gypsum, anhydrite",18.6,24.2,77.0,2017,UAE-reported annual imports (Comtrade)
+japan2011,8703,HS4,"Motor cars",3372,7325,46,2010,UAE-reported annual imports (Comtrade); UAE 2010 file has no 6-digit detail
+japan2011,8708,HS4,"Parts and accessories of motor vehicles",812,1833,44,2010,same
+japan2011,8704,HS4,"Trucks (goods vehicles)",322,821,39,2010,same
+japan2011,4011,HS4,"New pneumatic tyres",315,917,34,2010,same
+japan2011,8429,HS4,"Bulldozers, graders, excavators",201,502,40,2010,same
+japan2011,7304,HS4,"Seamless steel tubes and pipes",185,757,24,2010,same
+japan2011,8525,HS4,"Transmission apparatus (radio, phones in HS2007)",143,578,25,2010,same
+japan2011,8702,HS4,"Buses (10 or more persons)",119,312,38,2010,same
+japan2011,7305,HS4,"Other steel tubes and pipes (welded, large)",83,309,27,2010,same
+japan2011,8410,HS4,"Hydraulic turbines",46,54,86,2010,same
+china2020,851712,HS6,"Mobile phones",10629,18220,58,2019,UAE-reported annual imports (Comtrade)
+china2020,847130,HS6,"Laptops (portable computers under 10kg)",2796,3134,89,2019,same
+china2020,851762,HS6,"Network and communication apparatus",1871,2919,64,2019,same
+china2020,851830,HS6,"Headphones and earphones",677,741,91,2019,same
+china2020,851770,HS6,"Parts of telephone and communication apparatus",568,715,79,2019,same
+china2020,847150,HS6,"Computer processing units",511,1074,48,2019,same
+china2020,950450,HS6,"Video game consoles",324,328,99,2019,same
+china2020,854140,HS6,"Photosensitive devices incl. solar cells",284,315,90,2019,same
+china2020,848180,HS6,"Taps, valves and similar appliances",265,970,27,2019,same
+china2020,730419,HS6,"Seamless steel line pipe",258,324,80,2019,same
