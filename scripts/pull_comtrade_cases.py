@@ -44,8 +44,12 @@ def get(path, tries=6):
     """One API call with retries on the rate limit. Returns the list of rows."""
     for i in range(tries):
         r = requests.get(f"{BASE}/{path}", timeout=120)
-        if r.status_code == 429:
+        if r.status_code == 429:          # too many calls at once: wait a little
             time.sleep(5 * (i + 1))
+            continue
+        if r.status_code == 403:          # hourly call quota used up: wait for it to refill
+            print("  quota used up:", r.text[:120], "- waiting 10 minutes")
+            time.sleep(600)
             continue
         r.raise_for_status()
         j = r.json()
@@ -100,6 +104,15 @@ def reporter_monthly_to_uae(reporter, products, periods):
     return rows
 
 
+def uae_annual_all_partners(products, years):
+    """UAE-reported annual imports of the given products from every partner."""
+    rows = []
+    for y in years:
+        print("UAE annual imports", y)
+        rows += get(f"preview/C/A/HS?reporterCode={UAE}&period={y}&flowCode=M&cmdCode={','.join(products)}")
+    return rows
+
+
 def world_exports(products, years):
     """Every reporter's exports of each product to the world, for the candidate pool."""
     rows = []
@@ -138,6 +151,9 @@ if __name__ == "__main__":
     elif case == "china":
         save("china_reported_exports_to_uae_2019_2021.csv",
              reporter_monthly_to_uae(CHINA, CHINA_PRODUCTS, months(2019, 1, 2021, 6)), COLS)
+        # who replaced China: the UAE has no monthly records for 2020, so use its annual records
+        save("china_uae_annual_all_partners_2019_2020.csv",
+             uae_annual_all_partners(CHINA_PRODUCTS, [2019, 2020]), COLS)
         save("china_world_exports_2017_2019.csv", world_exports(CHINA_PRODUCTS, [2017, 2018, 2019]), COLS)
     else:
         print(__doc__)

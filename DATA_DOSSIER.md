@@ -219,8 +219,11 @@ should say whose customs reported it.
 
 1. **Japan at 4 digits only.** If we want 6 digits (small cars, specific trucks), we need Japan's
    own export records for 2010-12 (available monthly). Then we mix sides, and we must say so.
-2. **China after April 2020.** Our pull stopped at April 2020 when the free API quota ran out.
-   The script pulls the rest.
+2. **Not pulled yet (the free API quota ran out, then the computer running the browser went
+   offline):** China's exports to the UAE after April 2020, the UAE's annual 2019 and 2020
+   records for the China products (who replaced China), and the candidate pools for Japan and
+   China. `python scripts/pull_comtrade_cases.py china` and `... japan` pull all of it. The free
+   API allows a limited number of calls per hour, so the script waits when the quota runs out.
 3. **Who replaced China.** The UAE has no monthly records for 2020. Options: its annual 2019 vs
    2020 records (all suppliers, but 2020 is a COVID year everywhere), or other suppliers' monthly
    export records (but Vietnam, a likely phone replacer, needs checking).
